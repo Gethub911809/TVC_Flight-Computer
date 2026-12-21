@@ -1,0 +1,30 @@
+Powered by battery (included charging circuit)
+BQ25883RGER
+
+servo Control for TVC(PWM)
+
+GPS
+
+Altitude(BMP580)
+
+Velocity(ICM-45686)
+
+Data collection even when power off(microSD CARD)
+C52750848
+
+Bluetooth(STM32WBA23KEU7)*
+
+Camera connection point(s)
+Pyro charge connection
+
+Main MCU(STM32WBA23KEU7)*
+https://www.st.com/resource/en/datasheet/stm32wba23ke.pdf#page=0
+
+5V regulator
+TPS63070
+
+3.3v regulator
+LMR51430 
+
+USB-C
+C2765186
