@@ -6,18 +6,19 @@ servo Control for TVC(PWM)
 GPS
 
 Altitude(BMP580)
+C22391138
 
 Velocity(ICM-45686)
 
 Data collection even when power off(microSD CARD)
 C52750848
 
-Bluetooth(STM32WBA23KEU7)*
+Radio(C90039)*
 
 Camera connection point(s)
 Pyro charge connection
 
-Main MCU(STM32WBA23KEU7)*
+Main MCU(STM32F722RET6)*
 https://www.st.com/resource/en/datasheet/stm32wba23ke.pdf#page=0
 
 5V regulator
