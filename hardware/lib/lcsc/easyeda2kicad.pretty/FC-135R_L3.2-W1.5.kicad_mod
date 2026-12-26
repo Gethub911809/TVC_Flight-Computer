@@ -1,28 +1,170 @@
-(module easyeda2kicad:FC-135R_L3.2-W1.5 (layer F.Cu) (tedit 5DC5F6A4)
+(footprint "FC-135R_L3.2-W1.5"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
 	(descr "32.768KHz ±20ppm 12.5pF")
+	(property "Reference" "REF**"
+		(at 0 -4 0)
+		(layer "F.SilkS")
+		(uuid "9d8466e2-acd2-485c-814e-ca917df11fc5")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "FC-135R_L3.2-W1.5"
+		(at 0 4 0)
+		(layer "F.Fab")
+		(uuid "c724b520-ca65-438f-bfa3-f9a320c70427")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "f80fb4ff-1032-47b3-a2e5-d0f3fe1c933e")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "f72f2324-3df8-456d-b442-7b958e348a7f")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "LCSC Part" "C32346"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "dcef8bd7-432e-4a3b-8fc5-61de99fb4611")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
 	(attr smd)
-	(fp_text reference REF** (at 0.000 -4.000) (layer F.SilkS)
-		(effects (font (size 1 1) (thickness 0.15)))
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -0.51 -0.76)
+		(end 0.51 -0.76)
+		(stroke
+			(width 0.25)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "06552dbf-5c76-4ec6-b10b-1a96ad564518")
 	)
-	(fp_text value FC-135R_L3.2-W1.5 (at 0.000 4.000) (layer F.Fab)
-		(effects (font (size 1 1) (thickness 0.15)))
+	(fp_line
+		(start 0.51 0.76)
+		(end -0.51 0.76)
+		(stroke
+			(width 0.25)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "2071cc54-5acc-49ff-bc1b-a6b5fff594f4")
 	)
-	(fp_text user %R (at 0 0) (layer F.Fab)
-		(effects (font (size 1 1) (thickness 0.15)))
+	(fp_circle
+		(center -1.75 0.9)
+		(end -1.72 0.9)
+		(stroke
+			(width 0.06)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "2ad264fc-aab5-454c-883e-54380a52d3c4")
 	)
-	(property "LCSC Part" "C32346")
-	(fp_line (start -0.51 -0.76) (end 0.51 -0.76) (layer F.SilkS) (width 0.25))
-	(fp_line (start 0.51 0.76) (end -0.51 0.76) (layer F.SilkS) (width 0.25))
-	(pad 1 smd rect (at -1.25 0.00 90.00) (size 1.800 1.000) (layers F.Cu F.Paste F.Mask))
-	(pad 2 smd rect (at 1.25 0.00 90.00) (size 1.800 1.000) (layers F.Cu F.Paste F.Mask))
-	(fp_circle (center -1.75 0.90) (end -1.72 0.90) (layer F.SilkS) (width 0.06))
-	(fp_line (start -1.75 -0.90) (end 1.75 -0.90) (layer F.CrtYd) (width 0.05))
-	(fp_line (start 1.75 -0.90) (end 1.75 0.90) (layer F.CrtYd) (width 0.05))
-	(fp_line (start 1.75 0.90) (end -1.75 0.90) (layer F.CrtYd) (width 0.05))
-	(fp_line (start -1.75 0.90) (end -1.75 -0.90) (layer F.CrtYd) (width 0.05))
-	(model "hardware/lib/lcsc/easyeda2kicad.3dshapes/FC-135R_L3.2-W1.5.wrl"
-		(offset (xyz 0.000 0.000 0.000))
-		(scale (xyz 1 1 1))
-		(rotate (xyz 0 0 0))
+	(fp_line
+		(start -1.75 -0.9)
+		(end 1.75 -0.9)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "6d418b64-76da-43bb-9d04-2470fe465d8e")
+	)
+	(fp_line
+		(start -1.75 0.9)
+		(end -1.75 -0.9)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "38a84d7e-6bad-4e94-a384-90771b7cb681")
+	)
+	(fp_line
+		(start 1.75 -0.9)
+		(end 1.75 0.9)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "426f1e93-bb13-40ad-b471-a97d5d5cfc8c")
+	)
+	(fp_line
+		(start 1.75 0.9)
+		(end -1.75 0.9)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "27022730-ee31-4c96-9ead-04d1380a38c5")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "adb9ec35-d94c-46db-b876-ac44404642f8")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" smd rect
+		(at -1.25 0 90)
+		(size 1.8 1)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "06c6e811-287d-41cf-b4ec-589dc27ced29")
+	)
+	(pad "2" smd rect
+		(at 1.25 0 90)
+		(size 1.8 1)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "da947153-66f2-40ff-8fe9-ab6ab5de1462")
+	)
+	(embedded_fonts no)
+	(model "${TVC_DOCUMENT_ROOT}/hardware/lib/lcsc/easyeda2kicad.3dshapes/FC-135R_L3.2-W1.5.wrl"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
 	)
 )
