@@ -1,6 +1,6 @@
 {
   "board": {
-    "active_layer": 5,
+    "active_layer": 0,
     "active_layer_preset": "",
     "auto_track_width": true,
     "hidden_netclasses": [],
@@ -45,6 +45,7 @@
       "bitmaps",
       "pads",
       "zones",
+      "drc_warnings",
       "drc_exclusions",
       "locked_item_shadows",
       "conflict_shadows",
@@ -52,7 +53,7 @@
       "board_outline_area",
       "ly_points"
     ],
-    "visible_layers": "ffffffff_ffffffff_ffffd575_d5555572",
+    "visible_layers": "ffffffff_ffffffff_fffff575_ff5555d7",
     "zone_display_mode": 0
   },
   "git": {
@@ -123,21 +124,9 @@
         "open": true,
         "window": {
           "display": 0,
-          "maximized": true,
-          "pos_x": -9,
-          "pos_y": -9,
-          "size_x": 1938,
-          "size_y": 1098
-        }
-      },
-      {
-        "name": "TVC_Flight_Computer.kicad_sch",
-        "open": false,
-        "window": {
-          "display": 0,
-          "maximized": true,
-          "pos_x": -9,
-          "pos_y": -9,
+          "maximized": false,
+          "pos_x": -99,
+          "pos_y": 48,
           "size_x": 1938,
           "size_y": 1098
         }

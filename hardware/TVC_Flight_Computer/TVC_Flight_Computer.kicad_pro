@@ -60,7 +60,56 @@
           "width": 0.0
         }
       ],
-      "drc_exclusions": [],
+      "drc_exclusions": [
+        [
+          "footprint_type_mismatch|161200000|87717500|bda3140a-1d24-4ffc-849a-9a4e48f32652|00000000-0000-0000-0000-000000000000",
+          ""
+        ],
+        [
+          "footprint_type_mismatch|175900000|87817500|b1304cca-4592-4b43-80ad-9add3c4bbf6e|00000000-0000-0000-0000-000000000000",
+          ""
+        ],
+        [
+          "padstack|158310000|86417500|b1362394-12d4-492b-b5b7-6f6bf60ce913|00000000-0000-0000-0000-000000000000",
+          ""
+        ],
+        [
+          "padstack|164090000|86417500|08118424-a48f-4011-9b8c-4a50a3a9591f|00000000-0000-0000-0000-000000000000",
+          ""
+        ],
+        [
+          "padstack|166750000|47700000|cd01a337-aeae-4b86-a22b-eda3fdd81d80|00000000-0000-0000-0000-000000000000",
+          ""
+        ],
+        [
+          "padstack|173010000|86517500|2dcebac8-9ff5-436a-9564-4b7a8f0600e4|00000000-0000-0000-0000-000000000000",
+          ""
+        ],
+        [
+          "padstack|174750000|47700000|02f4877f-536c-4b56-b9ed-9b14f29dd6e7|00000000-0000-0000-0000-000000000000",
+          ""
+        ],
+        [
+          "padstack|178790000|86517500|e07ec728-facc-40a0-b017-d1afdfff0594|00000000-0000-0000-0000-000000000000",
+          ""
+        ],
+        [
+          "silk_edge_clearance|156700000|92200000|f18bcebe-945b-4c18-a77c-d07c11cf181e|fa245e92-df37-4252-bf5b-74dc0c8f733b",
+          ""
+        ],
+        [
+          "silk_edge_clearance|165770000|92200000|f18bcebe-945b-4c18-a77c-d07c11cf181e|4b826ccb-7e42-419a-8905-1964de11fbb3",
+          ""
+        ],
+        [
+          "silk_edge_clearance|171400000|92200000|f18bcebe-945b-4c18-a77c-d07c11cf181e|c19102ac-ab72-442d-a4a8-e8782849cb0e",
+          ""
+        ],
+        [
+          "silk_edge_clearance|180470000|92200000|f18bcebe-945b-4c18-a77c-d07c11cf181e|78361115-bd1b-43fd-8905-3bb11f0b4a70",
+          ""
+        ]
+      ],
       "meta": {
         "version": 2
       },
@@ -110,7 +159,7 @@
         "skew_out_of_range": "error",
         "solder_mask_bridge": "error",
         "starved_thermal": "error",
-        "text_height": "warning",
+        "text_height": "ignore",
         "text_on_edge_cuts": "error",
         "text_thickness": "warning",
         "through_hole_pad_without_hole": "error",
@@ -657,7 +706,7 @@
         "uuid": "16c83d42-f38a-4b9d-8b2a-c3a6fc92b3a1"
       }
     ],
-    "used_designators": "#PWR57-58,#PWR74,C39",
+    "used_designators": "",
     "variants": []
   },
   "sheets": [
