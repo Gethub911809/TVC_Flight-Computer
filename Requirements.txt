@@ -13,7 +13,9 @@ Velocity(ICM-45686)
 Data collection even when power off(microSD CARD)
 C52750848
 
-Radio(C90039)*
+Radio(C90039)
+
+wifi(C2934560)
 
 Camera connection point(s)
 Pyro charge connection
@@ -29,3 +31,7 @@ LMR51430
 
 USB-C
 C2765186
+
+
+
+i dont know how to read this :(
